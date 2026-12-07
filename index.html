@@ -26,11 +26,11 @@
 html{-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--ink);font:400 clamp(17px,4.6vw,19px)/1.65 HB,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
-.ph{position:relative;aspect-ratio:1/.74;background:url(img/hand-s.webp) 52% 0/122% auto no-repeat}
-.ph::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(transparent,var(--bg))}
-.nm{position:absolute;top:var(--s3);right:var(--s3);z-index:1;font:900 18px/1 FR;text-shadow:0 1px 8px rgba(0,0,0,.75)}
+.ph{position:relative;margin-top:auto;aspect-ratio:1/.8;background:url(img/hand-s.webp) 52% 100%/128% auto no-repeat}
+.ph::after{content:"";position:absolute;inset:0 0 auto;height:28%;background:linear-gradient(var(--bg),transparent)}
+.nm{margin-bottom:var(--s2);font:900 18px/1 FR}
 .nm i{display:block;margin-top:6px;font:400 14px/1 HB,sans-serif;font-style:normal;color:#e6ddd3}
-.tx{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:var(--s3);padding:var(--s2) var(--s3) var(--s4)}
+.tx{display:flex;flex-direction:column;gap:var(--s3);padding:var(--s4) var(--s3) var(--s3)}
 h1{font:900 clamp(42px,11.6vw,72px)/1.04 FR;letter-spacing:-.015em;text-wrap:balance}
 h1 small{display:block;margin-top:var(--s1);font-size:.68em;line-height:1.1;color:var(--grey)}
 h1 b{color:var(--or);font-weight:900}
@@ -40,12 +40,12 @@ p{color:var(--soft);text-wrap:pretty}
 .btn:active{transform:translateY(1px)}
 .btn svg{width:22px;height:22px;flex:none}
 @media (min-width:900px){
- .hero{flex-direction:row-reverse;align-items:stretch}
- .ph{flex:1.9;aspect-ratio:auto;min-height:100vh;background-image:url(img/hand.webp);background-size:cover;background-position:46% 18%}
+ .hero{flex-direction:row;align-items:stretch}
+ .ph{flex:1.9;aspect-ratio:auto;min-height:100vh;background-image:url(img/hand.webp);background-size:cover;background-position:46% 18%;margin-top:0}
  .ph::after{inset:0 auto 0 0;width:22%;height:auto;background:linear-gradient(270deg,transparent,var(--bg))}
  .ph::before{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(transparent,var(--bg))}
- .nm{right:auto;left:var(--s4);top:var(--s4);font-size:20px}
- .tx{flex:1;max-width:540px;justify-content:center;padding:96px 56px 96px 64px}
+ .nm{font-size:20px;margin-bottom:var(--s4)}
+ .tx{flex:1;max-width:540px;justify-content:center;padding:64px 56px 64px 64px}
  h1{font-size:clamp(56px,5.6vw,76px)}
  .btn{max-width:380px}
 }
@@ -54,14 +54,15 @@ p{color:var(--soft);text-wrap:pretty}
 </head>
 <body>
 <main class="hero">
- <div class="ph" role="img" aria-label="איילון של היום לוחץ יד לאיילון בגיל 16"><span class="nm">איילון בן חמו<i>ליווי כושר ותזונה</i></span></div>
  <div class="tx">
+  <span class="nm">איילון בן חמו<i>ליווי כושר ותזונה</i></span>
   <h1>עזרתי ל-<b dir="ltr">150+</b> אנשים לבנות גוף ולאהוב את&nbsp;עצמם.<small>גם אני התחלתי בתת&nbsp;משקל.</small></h1>
   <p>ועליתי 34 קילו. רזים, זה בשבילכם.</p>
   <a class="btn" href="https://wa.me/972544467104?text=%D7%94%D7%99%D7%99%20%D7%90%D7%99%D7%99%D7%9C%D7%95%D7%9F%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%AA%D7%94%D7%9C%D7%99%D7%9A" target="_blank" rel="noopener">
    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
    לפרטים על התהליך בוואטסאפ</a>
  </div>
+ <div class="ph" role="img" aria-label="איילון של היום לוחץ יד לאיילון בגיל 16"></div>
 </main>
 </body>
 </html>
